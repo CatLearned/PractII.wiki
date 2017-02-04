@@ -12,5 +12,5 @@ Welcome to the PractII wiki!
 
 # Результаты тестирования
 ### Cppcheck
-
+![Результаты cppcheck](https://github.com/CatLearned/PractII/blob/24c0341302811e0433198584327bc563b478d7f9/Pract2-cppcheck.PNG)
 ### Valgrind
